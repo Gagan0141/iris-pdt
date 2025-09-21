@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iris Flower Prediction</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <div class="scene">
+    <div class="card hero">
+      <h1>Iris Flower Prediction</h1>
+      <form method="post">
+        <div class="row">
+          <div class="field"><label>Sepal Length</label><input type="text" name="sepal_length" required></div>
+          <div class="field"><label>Sepal Width</label><input type="text" name="sepal_width" required></div>
+        </div>
+        <div class="row">
+          <div class="field"><label>Petal Length</label><input type="text" name="petal_length" required></div>
+          <div class="field"><label>Petal Width</label><input type="text" name="petal_width" required></div>
+        </div>
+        <button type="submit" class="btn">Predict</button>
+      </form>
+      <div class="result">{{ prediction_text }}</div>
+      <p class="small"><a href="{{ url_for('logout') }}">Logout</a></p>
+    </div>
+  </div>
+</body>
+</html>
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Iris Flower Prediction — Big & Curvy UI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <div class="scene">
+    <div class="blob" aria-hidden="true"></div>
+
+    <div class="card" style="grid-column:1/-1">
+      <div style="display:flex; gap:20px; align-items:center; justify-content:space-between;">
+        <div class="hero">
+          <h1>Iris Flower Prediction</h1>
+          <p>Enter the measurements and press Predict — big, curvy UI for easier input.</p>
+           
+        </div>
+      </div>
+
+      <form method="post" novalidate>
+        <div class="row">
+          <div class="field">
+            <label for="sepal_length">Sepal Length (cm)</label>
+            <input id="sepal_length" name="sepal_length" type="text" placeholder="e.g. 5.1" required>
+          </div>
+          <div class="field">
+            <label for="sepal_width">Sepal Width (cm)</label>
+            <input id="sepal_width" name="sepal_width" type="text" placeholder="e.g. 3.5" required>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="petal_length">Petal Length (cm)</label>
+            <input id="petal_length" name="petal_length" type="text" placeholder="e.g. 1.4" required>
+          </div>
+          <div class="field">
+            <label for="petal_width">Petal Width (cm)</label>
+            <input id="petal_width" name="petal_width" type="text" placeholder="e.g. 0.2" required>
+          </div>
+        </div>
+
+        <div style="display:flex; gap:12px; margin-top:8px; align-items:center; justify-content:center">
+          <button class="btn" type="submit">Predict</button>
+        </div>
+
+        <div class="result" role="status" aria-live="polite">
+          {{ prediction_text }}
+        </div>
+      </form>
+
+      <p style="margin-top:18px; color:var(--muted); font-size:13px; text-align:center">
+        Tip: use numeric values (decimals allowed). Values are interpreted in centimetres.
+      </p>
+    </div>
+
+    <aside class="panel">
+      <img class="iris-illustration" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><defs><linearGradient id='g' x1='0' x2='1'><stop stop-color='%236c63ff' offset='0'/><stop stop-color='%2300c2a8' offset='1'/></linearGradient></defs><g transform='translate(100,100)'><path d='M0-60 C28-60 60-40 60-8 C60 20 20 48 0 60 C-20 48 -60 20 -60-8 C-60 -40 -28 -60 0-60Z' fill='url(%23g)' opacity='0.95'/><circle cx='0' cy='-6' r='14' fill='white' opacity='0.08'/></g></svg>" alt="Iris illustration"/>
+      <h3 style="margin:10px 0 6px 0; font-size:16px">Quick Info</h3>
+      <p class="small">This UI uses large, rounded inputs and an airy card so it's easy to use on touch devices. The curved background adds personality without distracting from the form.</p>
+    </aside>
+  </div>
+</body>
+</html>
+ -->
